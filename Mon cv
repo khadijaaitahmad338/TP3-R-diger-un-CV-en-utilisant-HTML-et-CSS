@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Mon CV</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+<div class="container">
+    <img src="img.jpeg" alt="" width="150" height="150">
+
+<h1>Latifa outaoui</h1>
+   
+    <p>Email: khadijaaitahmad338@gmail.com</p>
+    <p>Téléphone : 0646101088</p>
+
+    <h2>Formation</h2>
+    <ul>
+        <li>Licence en Informatique(Réseaux et Sécurity Informatique) </li>
+        <li>Baccalauréat en 2025</li>
+        <li>Baccalauréat scinces physique</li>
+    </ul>
+
+    <h2>Expériences</h2>
+    <ul>
+        <li>projet universitaire</li>
+        <li>Participante a course régionale</li>
+        <li>Pientre une atelier</li>
+    </ul>
+
+    <h2>Compétences</h2>
+    <ul>
+        <li>HTML et CSS</li>
+        <li>Python</li>
+    </ul>
+    
+</div>
+
+</body>
+</html>
